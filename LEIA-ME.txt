@@ -1,0 +1,18 @@
+CARTÃO ELECTRÓNICO DE BOAS FESTAS — ESP
+
+COMO TESTAR
+1. Extraia a pasta do ZIP.
+2. Mantenha index.html, style.css, script.js e a pasta imagens juntos.
+3. Abra index.html no Chrome ou Edge.
+4. Clique em “Abrir o meu cartão”: aparece a capa da carta dobrada.
+5. Clique em “Abrir a carta”: aparece a mensagem da Directora.
+6. Clique em “Fechar a carta”: aparece o verso com o mural fornecido.
+7. Clique em “Fechar o envelope” para terminar.
+
+PERSONALIZAÇÃO PENDENTE
+- A capa contém um espaço reservado para a fotografia da ESP. Substitua o bloco esp-photo-placeholder no index.html por uma imagem oficial, quando esta for fornecida.
+- Substitua [Nome da Directora] e [Assinatura electrónica autorizada] pelos elementos aprovados.
+- O mural fornecido foi incluído em imagens/mural_malangatana.webp.
+
+PUBLICAÇÃO
+Para partilhar por link, publique a pasta completa num serviço de alojamento estático, por exemplo GitHub Pages. O link de partilha só funcionará publicamente depois dessa publicação.
