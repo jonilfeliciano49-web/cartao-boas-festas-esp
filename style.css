@@ -570,7 +570,9 @@ footer {
   }
 
   .card-message p {
-    font-size: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 10px;
   }
 
   .card-back img {
