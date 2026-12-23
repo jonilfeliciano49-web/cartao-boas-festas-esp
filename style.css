@@ -674,14 +674,14 @@ footer {
 /* AJUSTE DO TAMANHO DA MENSAGEM DA DIRECÇÃO */
 
 .card-message .handwritten-message > p:not(.holiday-wish) {
-  font-size: 30px !important;
+  font-size: 25px !important;
   line-height: 1.4 !important;
 }
 
 /* AJUSTE PARA TELEMÓVEIS */
 @media (max-width: 600px) {
   .card-message .handwritten-message > p:not(.holiday-wish) {
-    font-size: 25px !important;
+    font-size: 20px !important;
     line-height: 1.35 !important;
   }
 }
