@@ -1,49 +1,233 @@
+
 <!doctype html>
 <html lang="pt">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#428299">
-  <meta name="description" content="Cartão electrónico de Boas Festas da Escola de Saúde Pública.">
+
+  <meta name="description"
+        content="Cartão electrónico de Boas Festas da Escola de Saúde Pública.">
+
   <title>Boas Festas | Escola de Saúde Pública</title>
+
+  <!-- Fonte manuscrita Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
 <main class="page-shell">
-  <header class="brand-line"><div class="brand-mark">ESP</div><div>ESCOLA DE SAÚDE PÚBLICA</div></header>
-  <section class="intro"><p class="eyebrow">Uma mensagem especial para si</p><h1>Boas Festas!</h1><p id="introCopy">Tem uma mensagem da Escola de Saúde Pública. Abra o envelope para a descobrir.</p></section>
-  <section class="stage" aria-label="Cartão de Boas Festas dentro de um envelope">
+
+  <header class="brand-line">
+    <div class="brand-mark">ESP</div>
+    <div>ESCOLA DE SAÚDE PÚBLICA</div>
+  </header>
+
+  <section class="intro">
+    <p class="eyebrow">Uma mensagem especial para si</p>
+    <h1>Boas Festas!</h1>
+    <p id="introCopy">
+      Tem uma mensagem da Escola de Saúde Pública.
+      Abra o envelope para a descobrir.
+    </p>
+  </section>
+
+  <section class="stage"
+           aria-label="Cartão de Boas Festas dentro de um envelope">
+
     <div class="envelope-wrap" id="envelopeWrap">
+
       <div class="envelope" id="envelope">
+
         <div class="envelope-back"></div>
-        <section class="folded-card" id="foldedCard" aria-hidden="true">
+
+        <section class="folded-card"
+                 id="foldedCard"
+                 aria-hidden="true">
+
+          <!-- CAPA FRONTAL -->
           <div class="card-cover" id="cardCover">
-            <div class="cover-kicker">ESCOLA DE SAÚDE PÚBLICA</div>
-            <div class="esp-photo-placeholder"><span>INSERIR FOTOGRAFIA DA ESP</span></div>
-            <h2>Boas Festas!</h2><p>Uma mensagem especial para si</p>
-            <button class="action-button inside-open" id="openLetterButton" type="button">Abrir a carta</button>
+
+            <div class="cover-kicker">
+              ESCOLA DE SAÚDE PÚBLICA
+            </div>
+
+            <div class="esp-photo">
+              <img
+                src="imagens/foto_capa_esp.jpg"
+                alt="Escola de Saúde Pública">
+            </div>
+
+            <h2>Boas Festas!</h2>
+
+            <p>Uma mensagem especial para si</p>
+
+            <button class="action-button inside-open"
+                    id="openLetterButton"
+                    type="button">
+              Abrir a carta
+            </button>
+
           </div>
+
+          <!-- MENSAGEM DA DIRECÇÃO -->
           <div class="card-message" id="cardMessage" hidden>
-            <div class="letter-topline">ESCOLA DE SAÚDE PÚBLICA</div><h2>BOAS FESTAS!</h2>
-            <p>Nesta época festiva, a Escola de Saúde Pública expressa o seu sincero reconhecimento e agradecimento a todos os funcionários, parceiros e colaboradores pela dedicação, confiança e colaboração ao longo do ano.</p>
-            <p>Cada contributo, cada parceria e cada esforço partilhado têm sido importantes para o fortalecimento da nossa instituição e para a concretização dos nossos propósitos.</p>
-            <p>Que esta quadra festiva seja vivida com paz, alegria e união, junto das pessoas que vos são queridas. Que o novo ano traga saúde, esperança e novas oportunidades para continuarmos a trabalhar juntos e a alcançar grandes realizações.</p>
-            <div class="wish">A Escola de Saúde Pública deseja a todos Boas Festas e um Próspero Ano Novo!</div>
-            <div class="signature"><p>Com estima e consideração,</p><div class="signature-space">[Assinatura electrónica autorizada]</div><strong>[Nome da Directora]</strong><span>Directora da Escola de Saúde Pública</span></div>
-            <button class="action-button" id="closeLetterButton" type="button">Fechar a carta</button>
+
+            <div class="letter-topline">
+              ESCOLA DE SAÚDE PÚBLICA
+            </div>
+
+            <h2 class="handwritten-title">
+              ✨ FELIZ NATAL E PRÓSPERO 2027! ✨
+            </h2>
+
+            <div class="handwritten-message">
+
+              <p>
+                A Direcção da Escola de Saúde Pública expressa a sua
+                sincera gratidão a todos os funcionários, parceiros
+                e colaboradores pela confiança, parceria e colaboração
+                ao longo de 2026.
+              </p>
+
+              <p>
+                Que este Natal seja vivido com paz, alegria e união,
+                e que 2027 fortaleça os nossos laços de cooperação,
+                trazendo novas oportunidades e conquistas partilhadas.
+              </p>
+
+              <p class="holiday-wish">
+                Boas Festas!
+              </p>
+
+              <div class="signature">
+                <p>A Direcção da Escola de Saúde Pública</p>
+              </div>
+
+            </div>
+
+            <button class="action-button"
+                    id="closeLetterButton"
+                    type="button">
+              Fechar a carta
+            </button>
+
           </div>
+
+          <!-- VERSO DA CARTA -->
           <div class="card-back" id="cardBack" hidden>
-            <img src="imagens/mural_malangatana.webp" alt="Mural de Malangatana">
-            <p>Escola de Saúde Pública · Instituto Nacional de Saúde</p>
-            <button class="action-button" id="closeEnvelopeButton" type="button">Fechar o envelope</button>
+
+            <img src="imagens/mural_malangatana.webp"
+                 alt="Mural de Malangatana">
+
+            <p>
+              Escola de Saúde Pública · Instituto Nacional de Saúde
+            </p>
+
+            <button class="action-button"
+                    id="closeEnvelopeButton"
+                    type="button">
+              Fechar o envelope
+            </button>
+
           </div>
+
         </section>
-        <div class="envelope-front"></div><div class="envelope-flap"></div><div class="seal">ESP</div>
+
+        <div class="envelope-front"></div>
+        <div class="envelope-flap"></div>
+        <div class="seal">ESP</div>
+
       </div>
     </div>
-    <button class="action-button main-open" id="openButton" type="button">Abrir o meu cartão <span>↗</span></button>
+
+    <button class="action-button main-open"
+            id="openButton"
+            type="button">
+      Abrir o meu cartão <span>↗</span>
+    </button>
+
   </section>
-  <section class="share-area" id="shareArea" hidden><p>Partilhe esta mensagem.</p><div class="share-actions"><a id="whatsappLink" href="#" target="_blank" rel="noopener">Partilhar no WhatsApp</a><a id="emailLink" href="#">Enviar por e-mail</a></div><small>Depois de publicar o cartão, poderá partilhar o mesmo link.</small></section>
-  <footer>Escola de Saúde Pública · Instituto Nacional de Saúde</footer>
+
+  <!-- PARTILHA -->
+  <section class="share-area" id="shareArea" hidden>
+
+    <p>Partilhe esta mensagem.</p>
+
+    <div class="share-actions">
+
+      <a id="whatsappLink"
+         href="#"
+         target="_blank"
+         rel="noopener">
+        Partilhar no WhatsApp
+      </a>
+
+      <a id="emailLink" href="#">
+        Enviar por e-mail
+      </a>
+
+    </div>
+
+    <small>
+      Depois de publicar o cartão, poderá partilhar o mesmo link.
+    </small>
+
+  </section>
+
+  <footer>
+    Escola de Saúde Pública · Instituto Nacional de Saúde
+  </footer>
+
 </main>
+
 <script src="script.js"></script>
-</body></html>
+
+<!-- Estilo manuscrito da mensagem -->
+<style>
+  .handwritten-title,
+  .handwritten-message,
+  .handwritten-message p,
+  .handwritten-message .signature {
+    font-family: 'Caveat', cursive;
+  }
+
+  .handwritten-title {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.15;
+    text-align: center;
+  }
+
+  .handwritten-message {
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+
+  .handwritten-message p {
+    margin-bottom: 12px;
+  }
+
+  .handwritten-message .holiday-wish {
+    font-size: 30px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .handwritten-message .signature {
+    font-size: 25px;
+    font-weight: 600;
+    text-align: right;
+    margin-top: 18px;
+  }
+</style>
+
+</body>
+</html>
