@@ -273,13 +273,17 @@ h1 {
 .folded-card .card-cover .esp-photo img {
   position: absolute;
   inset: 0;
+
   display: block !important;
   width: 100% !important;
   height: 100% !important;
+
   max-width: none !important;
   max-height: none !important;
-  object-fit: cover !important;
+
+  object-fit: contain !important;
   object-position: center center !important;
+
   margin: 0 !important;
   padding: 0 !important;
 }
@@ -606,7 +610,38 @@ footer {
     height: 125px;
   }
 }
+/* GARANTIR A LETRA CURSIVA NA MENSAGEM */
 
+.handwritten-title,
+.handwritten-title *,
+.handwritten-message,
+.handwritten-message p,
+.handwritten-message .holiday-wish,
+.handwritten-message .signature,
+.handwritten-message .signature p {
+  font-family: 'Caveat', cursive !important;
+}
+
+.handwritten-title {
+  font-size: 42px !important;
+  font-weight: 700 !important;
+}
+
+.handwritten-message p {
+  font-size: 34px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+}
+
+.handwritten-message .holiday-wish {
+  font-size: 44px !important;
+  font-weight: 700 !important;
+}
+
+.handwritten-message .signature {
+  font-size: 30px !important;
+  font-weight: 600 !important;
+}
 /* ACESSIBILIDADE */
 
 @media (prefers-reduced-motion: reduce) {
