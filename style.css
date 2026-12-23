@@ -278,7 +278,7 @@ h1 {
   max-width: 100%;
   max-height: 100%;
 
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
 }
 /* Título da capa */
@@ -363,24 +363,25 @@ h1 {
 }
 
 .card-message p {
-  font-size: 15px;
-  line-height: 1.6;
-  margin: 0 0 12px;
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 0 0 14px;
 }
 
 .wish {
-  margin: 9px 0;
-  padding: 8px;
+  margin: 12px 0;
+  padding: 10px;
   background: var(--wine);
   color: white;
   text-align: center;
-  font-size: 12px;
+  font-size: 17px;
   font-style: italic;
+  line-height: 1.4;
 }
 
 .signature {
   text-align: center;
-  font: 11px Arial, sans-serif;
+  font: 14px Arial, sans-serif;
 }
 
 .signature p {
@@ -400,12 +401,12 @@ h1 {
 }
 
 .signature span {
-  margin-top: 3px;
-  font-size: 10px;
+  margin-top: 5px;
+  font-size: 13px;
 }
 
 .card-message .action-button {
-  display: block;
+  display: block;F
   margin: 10px auto 0;
 }
 
@@ -570,9 +571,9 @@ footer {
   }
 
   .card-message p {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   }
 
   .card-back img {
