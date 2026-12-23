@@ -384,18 +384,18 @@ h1 {
 }
 .signature {
   text-align: center;
-  font: 14px Arial, sans-serif;
+  font: 16px Arial, sans-serif;
 }
 
 .signature p {
-  margin: 5px;
+  margin: 7px;
 }
 
 .signature-space {
   font-style: italic;
   color: #8a8177;
-  font-size: 10px;
-  margin: 5px;
+  font-size: 14px;
+  margin: 7px;
 }
 
 .signature strong,
@@ -405,12 +405,7 @@ h1 {
 
 .signature span {
   margin-top: 5px;
-  font-size: 13px;
-}
-
-.card-message .action-button {
-  display: block;F
-  margin: 10px auto 0;
+  font-size: 15px;
 }
 
 /* Verso do cartão */
@@ -545,9 +540,11 @@ footer {
   }
 
   .folded-card .card-cover .esp-photo {
-    width: 90%;
-    max-height: 210px;
-    margin: 5px auto;
+  width: 90%;
+  height: 200px;
+  min-height: 200px;
+  flex-basis: 200px;
+  margin: 5px auto;
   }
 
   .card-cover h2 {
@@ -574,9 +571,9 @@ footer {
   }
 
   .card-message p {
-  font-size: 15px;
-  line-height: 1.5;
-  margin-bottom: 12px;
+  font-size: 17px !important;
+  line-height: 1.6 !important;
+  margin-bottom: 14px;
   }
 
   .card-back img {
