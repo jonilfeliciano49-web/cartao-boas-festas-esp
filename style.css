@@ -1,4 +1,3 @@
-
 :root {
   --wine: #861d29;
   --wine-dark: #5e111b;
@@ -16,7 +15,12 @@ body {
   min-height: 100vh;
   color: var(--ink);
   font-family: Georgia, 'Times New Roman', serif;
-  background: radial-gradient(circle at 15% 15%, #fffdf8 0, #f7eddf 45%, #ead9c4 100%);
+  background: radial-gradient(
+    circle at 15% 15%,
+    #fffdf8 0,
+    #f7eddf 45%,
+    #ead9c4 100%
+  );
 }
 
 .page-shell {
@@ -26,7 +30,7 @@ body {
   text-align: center;
 }
 
-/* Identidade da ESP */
+/* IDENTIDADE DA ESP */
 
 .brand-line {
   display: flex;
@@ -77,7 +81,7 @@ h1 {
   line-height: 1.5;
 }
 
-/* Área do envelope */
+/* ÁREA DO ENVELOPE */
 
 .stage {
   position: relative;
@@ -194,7 +198,7 @@ h1 {
   display: none !important;
 }
 
-/* Cartão dobrado */
+/* CARTÃO DOBRADO */
 
 .folded-card {
   position: absolute;
@@ -211,6 +215,7 @@ h1 {
   pointer-events: none;
   overflow: hidden;
 }
+
 .card-cover,
 .card-message,
 .card-back {
@@ -220,7 +225,7 @@ h1 {
   background: var(--cream);
 }
 
-/* Capa frontal */
+/* CAPA FRONTAL */
 
 .card-cover {
   display: flex;
@@ -254,15 +259,12 @@ h1 {
 .folded-card .card-cover .esp-photo {
   position: relative;
   display: block;
-
   width: 90%;
   height: 240px;
   min-height: 240px;
   flex: 0 0 240px;
-
   margin: 8px auto;
   padding: 0;
-
   overflow: hidden;
   border: 1px solid var(--gold);
   background: #f4ead8;
@@ -271,21 +273,18 @@ h1 {
 .folded-card .card-cover .esp-photo img {
   position: absolute;
   inset: 0;
-
   display: block !important;
   width: 100% !important;
   height: 100% !important;
-
   max-width: none !important;
   max-height: none !important;
-
   object-fit: cover !important;
   object-position: center center !important;
-
   margin: 0 !important;
   padding: 0 !important;
 }
-/* Título da capa */
+
+/* TÍTULO DA CAPA */
 
 .card-cover h2 {
   margin: 2px 0;
@@ -299,7 +298,7 @@ h1 {
   font-size: 11px;
 }
 
-/* Botões */
+/* BOTÕES */
 
 .action-button {
   border: 0;
@@ -318,22 +317,19 @@ h1 {
   transform: translateY(-2px);
 }
 
-/* Botão Abrir a carta */
+/* BOTÃO ABRIR A CARTA */
 
 .card-cover .inside-open {
   position: relative;
   z-index: 20;
-
   display: block;
   visibility: visible;
-
   flex-shrink: 0;
-
   padding: 10px 20px;
   font-size: 12px;
 }
 
-/* Botão principal */
+/* BOTÃO PRINCIPAL */
 
 .main-open {
   margin-top: 3px;
@@ -351,7 +347,7 @@ h1 {
   color: #e8c47f;
 }
 
-/* Mensagem da Direcção */
+/* MENSAGEM DA DIRECÇÃO */
 
 .card-message {
   overflow: auto;
@@ -366,49 +362,63 @@ h1 {
   margin: 8px 0 12px;
 }
 
-.card-message p {
-  font-size: 20px !important;
-  line-height: 1.7 !important;
-  margin: 0 0 18px;
+/* TÍTULO MANUSCRITO */
+
+.handwritten-title {
+  font-family: 'Caveat', cursive !important;
+  font-size: 42px !important;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
 }
 
-.wish {
-  margin: 14px 0;
-  padding: 12px;
-  background: var(--wine);
-  color: white;
-  text-align: center;
-  font-size: 19px !important;
-  font-style: italic;
+/* TEXTO MANUSCRITO */
+
+.handwritten-message {
+  font-family: 'Caveat', cursive !important;
+  font-size: 34px !important;
+  font-weight: 500;
   line-height: 1.5;
 }
-.signature {
+
+.handwritten-message p {
+  font-family: 'Caveat', cursive !important;
+  font-size: 34px !important;
+  line-height: 1.5 !important;
+  margin: 0 0 20px;
+}
+
+/* VOTO DE BOAS FESTAS */
+
+.handwritten-message .holiday-wish {
+  font-size: 44px !important;
+  font-weight: 700;
   text-align: center;
-  font: 16px Arial, sans-serif;
+  margin: 12px 0;
+}
+
+/* ASSINATURA */
+
+.handwritten-message .signature {
+  font-family: 'Caveat', cursive !important;
+  font-size: 30px !important;
+  font-weight: 600;
+  text-align: right;
+  margin-top: 22px;
 }
 
 .signature p {
   margin: 7px;
 }
 
-.signature-space {
-  font-style: italic;
-  color: #8a8177;
-  font-size: 14px;
-  margin: 7px;
-}
+/* BOTÃO FECHAR A CARTA */
 
-.signature strong,
-.signature span {
+.card-message .action-button {
   display: block;
+  margin: 10px auto 0;
 }
 
-.signature span {
-  margin-top: 5px;
-  font-size: 15px;
-}
-
-/* Verso do cartão */
+/* VERSO DO CARTÃO */
 
 .card-back {
   display: flex;
@@ -432,7 +442,7 @@ h1 {
   margin: 0;
 }
 
-/* Abertura do envelope */
+/* ABERTURA DO ENVELOPE */
 
 .envelope-wrap.open .folded-card {
   z-index: 8;
@@ -445,7 +455,7 @@ h1 {
   z-index: 3;
 }
 
-/* Partilha */
+/* PARTILHA */
 
 .share-area {
   max-width: 510px;
@@ -493,7 +503,7 @@ h1 {
   font: 11px/1.45 Arial, sans-serif;
 }
 
-/* Rodapé */
+/* RODAPÉ */
 
 footer {
   margin-top: 25px;
@@ -539,12 +549,14 @@ footer {
     gap: 3px;
   }
 
+  /* FOTOGRAFIA NO TELEMÓVEL */
+
   .folded-card .card-cover .esp-photo {
-  width: 90%;
-  height: 200px;
-  min-height: 200px;
-  flex-basis: 200px;
-  margin: 5px auto;
+    width: 90%;
+    height: 200px;
+    min-height: 200px;
+    flex-basis: 200px;
+    margin: 5px auto;
   }
 
   .card-cover h2 {
@@ -566,14 +578,28 @@ footer {
     font-size: 12px;
   }
 
+  /* MENSAGEM NO TELEMÓVEL */
+
   .card-message {
     padding: 12px 14px;
   }
 
-  .card-message p {
-  font-size: 17px !important;
-  line-height: 1.6 !important;
-  margin-bottom: 14px;
+  .handwritten-title {
+    font-size: 32px !important;
+  }
+
+  .handwritten-message,
+  .handwritten-message p {
+    font-size: 28px !important;
+    line-height: 1.4 !important;
+  }
+
+  .handwritten-message .holiday-wish {
+    font-size: 36px !important;
+  }
+
+  .handwritten-message .signature {
+    font-size: 25px !important;
   }
 
   .card-back img {
@@ -581,8 +607,7 @@ footer {
   }
 }
 
-
-/* Acessibilidade */
+/* ACESSIBILIDADE */
 
 @media (prefers-reduced-motion: reduce) {
   *,
