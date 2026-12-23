@@ -430,7 +430,7 @@ h1 {
 .envelope-wrap.open .folded-card {
   z-index: 8;
   opacity: 1;
-  transform: translateY(-115px);
+  transform: translateY(-75px);
   pointer-events: auto;
 }
 
@@ -518,7 +518,7 @@ footer {
   }
 
   .envelope-wrap.open .folded-card {
-    transform: translateY(-100px);
+    transform: translateY(-65px);
   }
 
   .card-cover {
