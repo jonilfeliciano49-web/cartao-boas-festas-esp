@@ -642,6 +642,35 @@ footer {
   font-size: 30px !important;
   font-weight: 600 !important;
 }
+/* FONTE MANUSCRITA DA MENSAGEM */
+
+.card-message .handwritten-title,
+.card-message .handwritten-message,
+.card-message .handwritten-message p,
+.card-message .handwritten-message .signature p {
+  font-family: 'Caveat', cursive !important;
+}
+
+.card-message .handwritten-title {
+  font-size: 42px !important;
+  font-weight: 700 !important;
+}
+
+.card-message .handwritten-message p {
+  font-size: 34px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+}
+
+.card-message .handwritten-message .holiday-wish {
+  font-size: 44px !important;
+  font-weight: 700 !important;
+}
+
+.card-message .handwritten-message .signature p {
+  font-size: 30px !important;
+  font-weight: 600 !important;
+}
 /* ACESSIBILIDADE */
 
 @media (prefers-reduced-motion: reduce) {
