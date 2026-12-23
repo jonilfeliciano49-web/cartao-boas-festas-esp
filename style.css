@@ -671,6 +671,20 @@ footer {
   font-size: 30px !important;
   font-weight: 600 !important;
 }
+/* AJUSTE DO TAMANHO DA MENSAGEM DA DIRECÇÃO */
+
+.card-message .handwritten-message > p:not(.holiday-wish) {
+  font-size: 30px !important;
+  line-height: 1.4 !important;
+}
+
+/* AJUSTE PARA TELEMÓVEIS */
+@media (max-width: 600px) {
+  .card-message .handwritten-message > p:not(.holiday-wish) {
+    font-size: 25px !important;
+    line-height: 1.35 !important;
+  }
+}
 /* ACESSIBILIDADE */
 
 @media (prefers-reduced-motion: reduce) {
